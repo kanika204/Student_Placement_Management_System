@@ -14,6 +14,44 @@ A full-stack **Student Placement Management System** built as a B.Tech Computer 
 
 ---
 
+## Software Engineering Deliverables
+
+* **Requirement Engineering & SRS Submission**  
+  Elicited and documented functional and non-functional requirements for SPMS roles (Student, Company, Admin) in a structured SRS.
+
+* **UML Use Case Modeling**  
+  Modeled role-based interactions across Student, Company, and Placement Officer workflows, capturing core boundaries like drive publishing, eligibility checks, and applications.
+
+* **Data Flow Diagram (DFD)**  
+  Mapped how data moves through SPMS—from authentication and profile updates to drive applications, interview scheduling, and notifications—using context and multi-level DFDs.
+
+* **UML Class Diagram Design**  
+  Designed the static object structure reflecting the Mongoose schemas (`User`, `Student`, `Company`, `PlacementDrive`, `Application`, `Interview`, `Notification`) and their relationships.
+
+* **UML Sequence & Activity Diagram Modeling**  
+  Traced dynamic workflows such as session-based authentication, automated eligibility validation, application status transitions, and interview scheduling.
+
+* **Design Analysis Report**  
+  Evaluated the modular MVC backend (`controllers/`, `middleware/`, `utils/`) and React frontend architecture for coupling, cohesion, and alignment with SPMS requirements.
+
+* **System Architecture Diagram**  
+  Illustrated the full-stack blueprint connecting the React.js/Vite client, Express.js REST API, MongoDB (Mongoose), and `express-session`/`connect-mongo` authentication layer (`docs/architecture.md`).
+
+* **Software Metrics & Complexity Analysis**  
+  Calculated size-oriented metrics, Halstead metrics, Function Point Analysis (FPA), and Cyclomatic Complexity using Control Flow Graphs (CFG) in a Metrics Calculation Report.
+
+* **Unit & Integration Testing (Test Case Document)**  
+  Documented and automated 17 unit tests (auth, validators, eligibility) and 11 Supertest API integration tests against `spms_test` (`docs/test-cases.md`, `backend/tests/`).
+
+* **Functional & Performance Testing**  
+  Validated end-to-end user journeys via Playwright browser tests (`e2e/tests/`) alongside functional verification of role-based access, eligibility rules, and system responsiveness.
+
+* **Agile Workflow & Project Management (Agile Sprint Board)**  
+  Managed SPMS development iteratively using an Agile sprint board to track user stories across backend APIs, React UI pages, seeding, and automated testing.
+
+* **Final Project Design Review & Project Documentation**  
+  Reviewed the finalized full-stack architecture and compiled complete technical documentation covering requirements, database design, REST APIs, and test reports (`docs/`).
+
 ## Project Structure
 
 ```text
